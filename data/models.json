@@ -192,30 +192,6 @@
     ]
   },
   {
-    "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "category": "image",
-    "link": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "description": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron, image-generation, nvidia-license, text-to-image, custom_code, arxiv:2610.38095, arxiv:2606.15007, arxiv:2606.02800, arxiv:2503.15558, arxiv:2611.31358, license:other, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "ControlNet",
-        "link": "https://github.com/lllyasviel/ControlNet",
-        "description": "图像姿态和线稿控制"
-      },
-      {
-        "name": "Real-ESRGAN",
-        "link": "https://replicate.com/xinntao/realesrgan",
-        "description": "图像放大和修复"
-      },
-      {
-        "name": "BLIP",
-        "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
-        "description": "图像描述生成"
-      }
-    ]
-  },
-  {
     "name": "google/cellgemma-e4b",
     "category": "text",
     "link": "https://huggingface.co/google/cellgemma-e4b",
@@ -264,82 +240,10 @@
     ]
   },
   {
-    "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-    "description": "gguf, llama.cpp, local, inkling, inkling-2-mini, moe, abliterated, uncensored, mixed-precision, imatrix, text-generation, en, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0, endpoints_compatible, region:us, conversational",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "ai-sage/GigaChat4-708B-A41B",
-    "category": "text",
-    "link": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
-    "description": "safetensors, gigachat4, instruct, fp8, moe, multilingual, long-context, conversational, reasoning, agentic, tool-use, function-calling, structured-output, code, hybrid-attention, linear-attention, sparse-attention, speculative-decoding, mtp, dflash2, text-generation, custom_code, ru, en, base_model:ai-sage/GigaChat4-708B-A41B-bf16, base_model:quantized:ai-sage/GigaChat4-708B-A41B-bf16, license:mit, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-    "description": "llama.cpp, gguf, uncensored, ternary, atomic-chat, text-generation, base_model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF, base_model:quantized:prism-ml/Ternary-Bonsai-2.5-27B-GGUF, license:apache-2.0, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
     "category": "image",
-    "link": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-    "description": "diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image, image-editing, fp8, int8, nvfp4, nf4, quantized, comfyui, uncensored, base_model:Qwen/Qwen-Image-2.1, base_model:quantized:Qwen/Qwen-Image-2.1, license:other, region:us",
+    "link": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "description": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron, image-generation, nvidia-license, text-to-image, custom_code, arxiv:2610.38095, arxiv:2606.15007, arxiv:2606.02800, arxiv:2503.15558, arxiv:2611.31358, license:other, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -360,10 +264,29 @@
     ]
   },
   {
-    "name": "KRAFTON/Raon-1-mini",
+    "name": "pyannote/speaker-diarization-community-1",
+    "category": "audio",
+    "link": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+    "description": "pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker, speaker-diarization, speaker-change-detection, voice-activity-detection, overlapped-speech-detection, automatic-speech-recognition, arxiv:2104.03603, arxiv:2111.14448, arxiv:2012.01477, arxiv:2110.07058, license:cc-by-4.0, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Qwen",
+        "link": "https://huggingface.co/Qwen",
+        "description": "转写后的文本理解"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "音频生成"
+      }
+    ]
+  },
+  {
+    "name": "ai-sage/GigaChat4-708B-A41B",
     "category": "text",
-    "link": "https://huggingface.co/KRAFTON/Raon-1-mini",
-    "description": "transformers, safetensors, raon1_mini, text-generation, raon, conversational, custom_code, license:apache-2.0, mxfp8, region:us",
+    "link": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+    "description": "safetensors, gigachat4, instruct, fp8, moe, multilingual, long-context, conversational, reasoning, agentic, tool-use, function-calling, structured-output, code, hybrid-attention, linear-attention, sparse-attention, speculative-decoding, mtp, dflash2, text-generation, custom_code, ru, en, base_model:ai-sage/GigaChat4-708B-A41B-bf16, base_model:quantized:ai-sage/GigaChat4-708B-A41B-bf16, license:mit, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -408,6 +331,30 @@
     ]
   },
   {
+    "name": "ccore/Inkling-2-Mini-3D-Coder",
+    "category": "text",
+    "link": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
+    "description": "safetensors, gguf, inkling2_loop, threejs, 3d-generation, code, lora, text-generation, conversational, en, dataset:ccore/ThreeJS-3D-Scenes, dataset:ccore/ThreeJS-3D-Scenes-v2, base_model:thinkingmachines/Inkling-2-Mini, base_model:finetune:thinkingmachines/Inkling-2-Mini, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "ai-sage/GigaChat4-37B-A4B",
     "category": "text",
     "link": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
@@ -432,77 +379,10 @@
     ]
   },
   {
-    "name": "baidu/ERNIE-5.5-Flash-Preview",
+    "name": "OpenUncensored/Ergo-Uncensored",
     "category": "text",
-    "link": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-    "description": "transformers, safetensors, ernie5_5_moe, text-generation, ERNIE5.5, MoE, agent, en, zh, arxiv:2610.24766, arxiv:2610.17959, arxiv:2610.40577, base_model:baidu/ERNIE-5.5-Flash-Base, base_model:finetune:baidu/ERNIE-5.5-Flash-Base, license:apache-2.0, eval-results, endpoints_compatible, 8-bit, fp8, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "pyannote/speaker-diarization-community-1",
-    "category": "audio",
-    "link": "https://huggingface.co/pyannote/speaker-diarization-community-1",
-    "description": "pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker, speaker-diarization, speaker-change-detection, voice-activity-detection, overlapped-speech-detection, automatic-speech-recognition, arxiv:2104.03603, arxiv:2111.14448, arxiv:2012.01477, arxiv:2110.07058, license:cc-by-4.0, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "Qwen",
-        "link": "https://huggingface.co/Qwen",
-        "description": "转写后的文本理解"
-      },
-      {
-        "name": "Stable Audio",
-        "link": "https://stability.ai/stable-audio",
-        "description": "音频生成"
-      }
-    ]
-  },
-  {
-    "name": "InfiX-ai/InfiX-V1-base",
-    "category": "text",
-    "link": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
-    "description": "transformers, safetensors, infix_v1, text-generation, custom_code, license:mit, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "ccore/Inkling-2-Mini-3D-Coder",
-    "category": "text",
-    "link": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
-    "description": "safetensors, gguf, inkling2_loop, threejs, 3d-generation, code, lora, text-generation, conversational, en, dataset:ccore/ThreeJS-3D-Scenes, dataset:ccore/ThreeJS-3D-Scenes-v2, base_model:thinkingmachines/Inkling-2-Mini, base_model:finetune:thinkingmachines/Inkling-2-Mini, license:apache-2.0, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+    "description": "transformers, safetensors, ergo, text-generation, uncensored, abliterated, moe, mxfp4, coding, conversational, en, base_model:Amazon-FMR/Ergo, base_model:finetune:Amazon-FMR/Ergo, license:other, endpoints_compatible, 8-bit, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -562,6 +442,54 @@
         "name": "Stable Audio",
         "link": "https://stability.ai/stable-audio",
         "description": "音频生成"
+      }
+    ]
+  },
+  {
+    "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "category": "text",
+    "link": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "description": "gguf, llama.cpp, local, inkling, inkling-2-mini, moe, abliterated, uncensored, mixed-precision, imatrix, text-generation, en, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0, endpoints_compatible, region:us, conversational",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "baidu/ERNIE-5.5-Flash-Preview",
+    "category": "text",
+    "link": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+    "description": "transformers, safetensors, ernie5_5_moe, text-generation, ERNIE5.5, MoE, agent, en, zh, arxiv:2610.24766, arxiv:2610.17959, arxiv:2610.40577, base_model:baidu/ERNIE-5.5-Flash-Base, base_model:finetune:baidu/ERNIE-5.5-Flash-Base, license:apache-2.0, eval-results, endpoints_compatible, 8-bit, fp8, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
       }
     ]
   },

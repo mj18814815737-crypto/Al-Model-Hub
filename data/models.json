@@ -144,6 +144,30 @@
     ]
   },
   {
+    "name": "google/cellgemma-e4b",
+    "category": "text",
+    "link": "https://huggingface.co/google/cellgemma-e4b",
+    "description": "transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction, gene-expression, gemma4, base_model:google/gemma-4-E4B-it, base_model:finetune:google/gemma-4-E4B-it, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "category": "text",
     "link": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -168,10 +192,10 @@
     ]
   },
   {
-    "name": "google/cellgemma-e4b",
+    "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "category": "text",
-    "link": "https://huggingface.co/google/cellgemma-e4b",
-    "description": "transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction, gene-expression, gemma4, base_model:google/gemma-4-E4B-it, base_model:finetune:google/gemma-4-E4B-it, license:apache-2.0, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "description": "gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4, text-generation, arxiv:2604.18556, arxiv:2605.00649, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -216,10 +240,10 @@
     ]
   },
   {
-    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "name": "strata-engine/Qwen4-35B-A3B-Strata",
     "category": "text",
-    "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-    "description": "gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding, agentic, abliterated, uncensored, text-generation, en, zh, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
+    "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "description": "gguf, strata, qwen, qwen4, moe, quantization, mtp, text-generation, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -264,10 +288,10 @@
     ]
   },
   {
-    "name": "strata-engine/Qwen4-35B-A3B-Strata",
+    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
     "category": "text",
-    "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-    "description": "gguf, strata, qwen, qwen4, moe, quantization, mtp, text-generation, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us",
+    "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "description": "gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding, agentic, abliterated, uncensored, text-generation, en, zh, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
     "downloadUrl": "",
     "mates": [
       {
@@ -336,26 +360,26 @@
     ]
   },
   {
-    "name": "inclusionAI/Ming-Image-0.2-Design",
-    "category": "image",
-    "link": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-    "description": "custom, diffusers, safetensors, bailingmm_moe_v2_lite, text-to-image, image-generation, graphic-design, text-rendering, rgba, license:mit, region:us",
+    "name": "RecursiveSI/flint-v1.1",
+    "category": "text",
+    "link": "https://huggingface.co/RecursiveSI/flint-v1.1",
+    "description": "transformers, safetensors, flint, text-generation, conversational, license:apache-2.0, eval-results, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
-        "name": "ControlNet",
-        "link": "https://github.com/lllyasviel/ControlNet",
-        "description": "图像姿态和线稿控制"
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
       },
       {
-        "name": "Real-ESRGAN",
-        "link": "https://replicate.com/xinntao/realesrgan",
-        "description": "图像放大和修复"
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
       },
       {
-        "name": "BLIP",
-        "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
-        "description": "图像描述生成"
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
       }
     ]
   },
@@ -380,30 +404,6 @@
         "name": "BLIP",
         "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
         "description": "图像描述生成"
-      }
-    ]
-  },
-  {
-    "name": "RecursiveSI/flint-v1.1",
-    "category": "text",
-    "link": "https://huggingface.co/RecursiveSI/flint-v1.1",
-    "description": "transformers, safetensors, flint, text-generation, conversational, license:apache-2.0, eval-results, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
       }
     ]
   },

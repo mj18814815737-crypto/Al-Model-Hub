@@ -168,6 +168,25 @@
     ]
   },
   {
+    "name": "CohereLabs/cohere-transcribe-2.0",
+    "category": "audio",
+    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Qwen",
+        "link": "https://huggingface.co/Qwen",
+        "description": "转写后的文本理解"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "音频生成"
+      }
+    ]
+  },
+  {
     "name": "openbmb/MiniCPM5-15B-A2.5B",
     "category": "text",
     "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
@@ -240,30 +259,6 @@
     ]
   },
   {
-    "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "description": "llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device, hybrid-attention, agentic, tool-calling, speculative-decoding, mtp, prismml, bonsai, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us, conversational",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
     "name": "strata-engine/Qwen4-35B-A3B-Strata",
     "category": "text",
     "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
@@ -288,9 +283,9 @@
     ]
   },
   {
-    "name": "CohereLabs/cohere-transcribe-2.0",
+    "name": "CohereLabs/cohere-transcribe-2.0-nano",
     "category": "audio",
-    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
     "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
@@ -303,6 +298,30 @@
         "name": "Stable Audio",
         "link": "https://stability.ai/stable-audio",
         "description": "音频生成"
+      }
+    ]
+  },
+  {
+    "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "category": "text",
+    "link": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "description": "llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device, hybrid-attention, agentic, tool-calling, speculative-decoding, mtp, prismml, bonsai, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us, conversational",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
       }
     ]
   },
@@ -355,10 +374,34 @@
     ]
   },
   {
-    "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "name": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
     "category": "text",
-    "link": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "description": "gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, inkling, text-generation, arxiv:2604.18556, arxiv:2605.00649, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
+    "link": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+    "description": "gguf, qwen4, gsq-rco, control-vector, abliteration, uncensored, dflash2, strata, moe, text-generation, arxiv:2604.18556, arxiv:2605.00649, base_model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, base_model:quantized:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, license:apache-2.0, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "abhisheke203/cadence-9b",
+    "category": "text",
+    "link": "https://huggingface.co/abhisheke203/cadence-9b",
+    "description": "transformers, safetensors, qwen3_5_text, text-generation, qwen3.5, writing, dpo, sft, conversational, base_model:Qwen/Qwen3.5-9B, base_model:finetune:Qwen/Qwen3.5-9B, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {

@@ -120,6 +120,25 @@
     ]
   },
   {
+    "name": "CohereLabs/cohere-transcribe-2.0",
+    "category": "audio",
+    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Qwen",
+        "link": "https://huggingface.co/Qwen",
+        "description": "转写后的文本理解"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "音频生成"
+      }
+    ]
+  },
+  {
     "name": "Amazon-FMR/Ergo",
     "category": "text",
     "link": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -144,10 +163,10 @@
     ]
   },
   {
-    "name": "openbmb/MiniCPM5-15B-A2.5B",
+    "name": "Nanbeige/Nanbeige4.3-3B",
     "category": "text",
-    "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-    "description": "transformers, safetensors, minicpm5_moe, text-generation, minicpm, minicpm5, moe, long-context, tool-calling, on-device, edge-ai, conversational, en, zh, dataset:openbmb/Ultra-FineWeb, dataset:openbmb/UltraX-Preview, dataset:openbmb/Ultra-FineWeb-L3, dataset:openbmb/UltraData-Math, dataset:openbmb/UltraData-Code, dataset:openbmb/UltraData-SFT-2605, dataset:openbmb/UltraData-SFT-Agent-2609, dataset:openbmb/UltraData-RL-2609, arxiv:2506.07900, arxiv:2602.09003, license:apache-2.0, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "description": "transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code, en, zh, base_model:Nanbeige/Nanbeige4.2-3B, base_model:finetune:Nanbeige/Nanbeige4.2-3B, license:apache-2.0, eval-results, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -164,25 +183,6 @@
         "name": "Vector Database",
         "link": "https://www.pinecone.io",
         "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "CohereLabs/cohere-transcribe-2.0",
-    "category": "audio",
-    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "Qwen",
-        "link": "https://huggingface.co/Qwen",
-        "description": "转写后的文本理解"
-      },
-      {
-        "name": "Stable Audio",
-        "link": "https://stability.ai/stable-audio",
-        "description": "音频生成"
       }
     ]
   },
@@ -235,58 +235,34 @@
     ]
   },
   {
+    "name": "openbmb/MiniCPM5-15B-A2.5B",
+    "category": "text",
+    "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "description": "transformers, safetensors, minicpm5_moe, text-generation, minicpm, minicpm5, moe, long-context, tool-calling, on-device, edge-ai, conversational, en, zh, dataset:openbmb/Ultra-FineWeb, dataset:openbmb/UltraX-Preview, dataset:openbmb/Ultra-FineWeb-L3, dataset:openbmb/UltraData-Math, dataset:openbmb/UltraData-Code, dataset:openbmb/UltraData-SFT-2605, dataset:openbmb/UltraData-SFT-Agent-2609, dataset:openbmb/UltraData-RL-2609, arxiv:2506.07900, arxiv:2602.09003, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "black-forest-labs/flung-8b",
     "category": "text",
     "link": "https://huggingface.co/black-forest-labs/flung-8b",
     "description": "transformers, safetensors, flung, feature-extraction, language-flow, text-generation, conversational, custom_code, en, arxiv:2612.06003, license:cc-by-nc-4.0, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "Nanbeige/Nanbeige4.3-3B",
-    "category": "text",
-    "link": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-    "description": "transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code, en, zh, base_model:Nanbeige/Nanbeige4.2-3B, base_model:finetune:Nanbeige/Nanbeige4.2-3B, license:apache-2.0, eval-results, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "google/cellgemma-e4b",
-    "category": "text",
-    "link": "https://huggingface.co/google/cellgemma-e4b",
-    "description": "transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction, gene-expression, gemma4, base_model:google/gemma-4-E4B-it, base_model:finetune:google/gemma-4-E4B-it, license:apache-2.0, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -326,10 +302,58 @@
     ]
   },
   {
+    "name": "google/cellgemma-e4b",
+    "category": "text",
+    "link": "https://huggingface.co/google/cellgemma-e4b",
+    "description": "transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction, gene-expression, gemma4, base_model:google/gemma-4-E4B-it, base_model:finetune:google/gemma-4-E4B-it, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "category": "text",
     "link": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "description": "llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda, metal, on-device, hybrid-attention, agentic, tool-calling, speculative-decoding, mtp, prismml, bonsai, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us, conversational",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "category": "text",
+    "link": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2",
+    "description": "sglang, safetensors, qwen3, speculative-decoding, dflash2, qwen4, text-generation, base_model:Qwen/Qwen4-35B-A3B, base_model:adapter:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us",
     "downloadUrl": "",
     "mates": [
       {

@@ -211,6 +211,25 @@
     ]
   },
   {
+    "name": "CohereLabs/cohere-transcribe-2.0-nano",
+    "category": "audio",
+    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+    "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Qwen",
+        "link": "https://huggingface.co/Qwen",
+        "description": "转写后的文本理解"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "音频生成"
+      }
+    ]
+  },
+  {
     "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
     "category": "text",
     "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
@@ -259,29 +278,10 @@
     ]
   },
   {
-    "name": "CohereLabs/cohere-transcribe-2.0-nano",
-    "category": "audio",
-    "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-    "description": "transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio, hf-asr-leaderboard, speech-recognition, transcription, word-timestamps, forced-alignment, ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh, license:apache-2.0, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "Qwen",
-        "link": "https://huggingface.co/Qwen",
-        "description": "转写后的文本理解"
-      },
-      {
-        "name": "Stable Audio",
-        "link": "https://stability.ai/stable-audio",
-        "description": "音频生成"
-      }
-    ]
-  },
-  {
-    "name": "black-forest-labs/flung-8b",
+    "name": "BILGEM-AI/Bilge-9B-base",
     "category": "text",
-    "link": "https://huggingface.co/black-forest-labs/flung-8b",
-    "description": "transformers, safetensors, flung, feature-extraction, language-flow, text-generation, conversational, custom_code, en, arxiv:2612.06003, license:cc-by-nc-4.0, region:us",
+    "link": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+    "description": "transformers, safetensors, qwen3, text-generation, BİLGEM, tr, en, license:other, text-generation-inference, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -350,34 +350,10 @@
     ]
   },
   {
-    "name": "BILGEM-AI/Bilge-9B-base",
+    "name": "black-forest-labs/flung-8b",
     "category": "text",
-    "link": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-    "description": "transformers, safetensors, qwen3, text-generation, BİLGEM, tr, en, license:other, text-generation-inference, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "google/cellgemma-e4b",
-    "category": "text",
-    "link": "https://huggingface.co/google/cellgemma-e4b",
-    "description": "transformers, safetensors, gemma4_text, text-generation, biology, single-cell, transcriptomics, perturbation-prediction, gene-expression, gemma4, base_model:google/gemma-4-E4B-it, base_model:finetune:google/gemma-4-E4B-it, license:apache-2.0, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/black-forest-labs/flung-8b",
+    "description": "transformers, safetensors, flung, feature-extraction, language-flow, text-generation, conversational, custom_code, en, arxiv:2612.06003, license:cc-by-nc-4.0, region:us",
     "downloadUrl": "",
     "mates": [
       {

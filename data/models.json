@@ -144,10 +144,82 @@
     ]
   },
   {
+    "name": "LoyalAI/loyal-6gb",
+    "category": "text",
+    "link": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "description": "gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "BILGEM-AI/Bilge-9B-base",
     "category": "text",
     "link": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
     "description": "transformers, safetensors, qwen3, text-generation, BİLGEM, tr, en, license:other, text-generation-inference, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "category": "text",
+    "link": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "description": "gguf, qwen4, qwen4-35b-a3b, fable-5, coding, distilled, moe, llama.cpp, agentic, code, reasoning, text-generation, dataset:DSFFGFG456/fable-5-coding-and-debugging-traces, base_model:Qwen/Qwen4-35B-A3B, base_model:finetune:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "category": "text",
+    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -211,82 +283,10 @@
     ]
   },
   {
-    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
     "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
     "category": "text",
     "link": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
     "description": "trellis, qwen4_moe, lookatmyquant, quantization, moe, flash-offload, mobile, mlx, cuda, text-generation, conversational, en, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-    "description": "gguf, qwen4, qwen4-35b-a3b, fable-5, coding, distilled, moe, llama.cpp, agentic, code, reasoning, text-generation, dataset:DSFFGFG456/fable-5-coding-and-debugging-traces, base_model:Qwen/Qwen4-35B-A3B, base_model:finetune:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "LoyalAI/loyal-6gb",
-    "category": "text",
-    "link": "https://huggingface.co/LoyalAI/loyal-6gb",
-    "description": "gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -355,30 +355,6 @@
     ]
   },
   {
-    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-    "description": "gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding, agentic, abliterated, uncensored, text-generation, en, zh, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
     "name": "Zyphra/ZAYA1.5-8B-Diffusion",
     "category": "text",
     "link": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
@@ -403,34 +379,10 @@
     ]
   },
   {
-    "name": "Nanbeige/Nanbeige4.3-3B-GGUF",
+    "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
     "category": "text",
-    "link": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
-    "description": "gguf, llama.cpp, ollama, quantization, qat, llm, nanbeige, agent, text-generation, en, zh, base_model:Nanbeige/Nanbeige4.3-3B, base_model:quantized:Nanbeige/Nanbeige4.3-3B, license:apache-2.0, endpoints_compatible, region:us, conversational",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
-    "category": "text",
-    "link": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
-    "description": "trellis, qwen4_moe, lookatmyquant, quantization, moe, mlx, cuda, text-generation, conversational, en, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, region:us",
+    "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "description": "gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding, agentic, abliterated, uncensored, text-generation, en, zh, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
     "downloadUrl": "",
     "mates": [
       {

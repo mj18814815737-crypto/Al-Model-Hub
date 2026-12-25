@@ -168,6 +168,30 @@
     ]
   },
   {
+    "name": "FermionResearch/Neutrino-2",
+    "category": "text",
+    "link": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "description": "neutrino2, neutrino-2, fermion-research, reasoning, looped, fermion-kv, apple-silicon, edge-ai, local-agents, text-generation, conversational, en, zh, de, es, fr, ja, ru, sw, te, th, bn, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:other, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
     "name": "LoyalAI/loyal-6gb",
     "category": "text",
     "link": "https://huggingface.co/LoyalAI/loyal-6gb",
@@ -188,54 +212,6 @@
         "name": "Vector Database",
         "link": "https://www.pinecone.io",
         "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
-    "category": "text",
-    "link": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-    "description": "transformers, safetensors, qwen3, text-generation, relic, point-in-time, historical, y2k, forecasting, chat, conversational, custom_code, en, license:apache-2.0, text-generation-inference, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "HuggingFaceSwarms/SmolSwarm-9B",
-    "category": "text",
-    "link": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
-    "description": "transformers, safetensors, qwen3_5, image-text-to-text, smolswarm, multi-agent, agent-swarm, math, sft, conversational, text-generation, en, dataset:HuggingFaceSwarms/FineSwarms-Math, base_model:Qwen/Qwen3.5-9B, base_model:finetune:Qwen/Qwen3.5-9B, license:apache-2.0, endpoints_compatible, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "ControlNet",
-        "link": "https://github.com/lllyasviel/ControlNet",
-        "description": "图像姿态和线稿控制"
-      },
-      {
-        "name": "Real-ESRGAN",
-        "link": "https://replicate.com/xinntao/realesrgan",
-        "description": "图像放大和修复"
-      },
-      {
-        "name": "BLIP",
-        "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
-        "description": "图像描述生成"
       }
     ]
   },
@@ -264,10 +240,10 @@
     ]
   },
   {
-    "name": "FermionResearch/Neutrino-2",
+    "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
     "category": "text",
-    "link": "https://huggingface.co/FermionResearch/Neutrino-2",
-    "description": "neutrino2, neutrino-2, fermion-research, reasoning, looped, fermion-kv, apple-silicon, edge-ai, local-agents, text-generation, conversational, en, zh, de, es, fr, ja, ru, sw, te, th, bn, base_model:thinkingmachines/Inkling-2-Mini, base_model:quantized:thinkingmachines/Inkling-2-Mini, license:other, region:us",
+    "link": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "description": "transformers, safetensors, qwen3, text-generation, relic, point-in-time, historical, y2k, forecasting, chat, conversational, custom_code, en, license:apache-2.0, text-generation-inference, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -336,10 +312,34 @@
     ]
   },
   {
-    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "name": "Sauers/daughter-eim1",
     "category": "text",
-    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
+    "link": "https://huggingface.co/Sauers/daughter-eim1",
+    "description": "pytorch, safetensors, character-level, poetry, interpretability, text-generation, zh, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "category": "text",
+    "link": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+    "description": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, license:llama3, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -379,10 +379,10 @@
     ]
   },
   {
-    "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
     "category": "text",
-    "link": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-    "description": "transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, conversational, en, license:llama3, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker, region:us",
+    "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "description": "transformers, safetensors, dory2, text-generation, nvidia, pytorch, nemotron-labs, dory, conversational, en, dataset:nvidia/nemotron-post-training-v3, dataset:nvidia/nemotron-pre-training-datasets, arxiv:2610.12582, license:other, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -403,10 +403,34 @@
     ]
   },
   {
-    "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "name": "HuggingFaceSwarms/SmolSwarm-9B",
     "category": "text",
-    "link": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-    "description": "gguf, qwen4, qwen4-35b-a3b, fable-5, coding, distilled, moe, llama.cpp, agentic, code, reasoning, text-generation, dataset:DSFFGFG456/fable-5-coding-and-debugging-traces, base_model:Qwen/Qwen4-35B-A3B, base_model:finetune:Qwen/Qwen4-35B-A3B, license:apache-2.0, endpoints_compatible, region:us, imatrix, conversational",
+    "link": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+    "description": "transformers, safetensors, qwen3_5, image-text-to-text, smolswarm, multi-agent, agent-swarm, math, sft, conversational, text-generation, en, dataset:HuggingFaceSwarms/FineSwarms-Math, base_model:Qwen/Qwen3.5-9B, base_model:finetune:Qwen/Qwen3.5-9B, license:apache-2.0, endpoints_compatible, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "ControlNet",
+        "link": "https://github.com/lllyasviel/ControlNet",
+        "description": "图像姿态和线稿控制"
+      },
+      {
+        "name": "Real-ESRGAN",
+        "link": "https://replicate.com/xinntao/realesrgan",
+        "description": "图像放大和修复"
+      },
+      {
+        "name": "BLIP",
+        "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
+        "description": "图像描述生成"
+      }
+    ]
+  },
+  {
+    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "category": "text",
+    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
     "downloadUrl": "",
     "mates": [
       {

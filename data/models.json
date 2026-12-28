@@ -123,7 +123,7 @@
     "name": "zai-org/GLM-5.4",
     "category": "text",
     "link": "https://huggingface.co/zai-org/GLM-5.4",
-    "description": "transformers, safetensors, glm_loop, text-generation, conversational, en, zh, arxiv:2602.15763, license:other, endpoints_compatible, mxfp8, region:us",
+    "description": "transformers, safetensors, glm_loop, text-generation, conversational, en, zh, arxiv:2602.15763, license:other, eval-results, endpoints_compatible, mxfp8, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -144,26 +144,21 @@
     ]
   },
   {
-    "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "category": "text",
-    "link": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "description": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron-labs-cascade-3, mixture-of-experts, reasoning, agentic-coding, tool-use, conversational, custom_code, base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, license:other, eval-results, endpoints_compatible, region:us",
+    "name": "TelegramMessenger/TinyASR",
+    "category": "audio",
+    "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "description": "tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual, quantized, int4, on-device, streaming, zipformer, zapformer, af, am, ar, as, az, ba, be, bg, bn, bs, cs, da, de, el, en, es, et, fa, fi, fr, gu, he, hi, hr, hu, hy, id, is, it, ja, ka, kk, km, kn, ko, ku, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, nb, nl, nn, or, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, ta, te, tg, th, tk, tr, tt, uk, ur, uz, vi, yue, zh, license:gpl-3.0, region:us",
     "downloadUrl": "",
     "mates": [
       {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
+        "name": "Qwen",
+        "link": "https://huggingface.co/Qwen",
+        "description": "转写后的文本理解"
       },
       {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "音频生成"
       }
     ]
   },
@@ -216,10 +211,10 @@
     ]
   },
   {
-    "name": "LoyalAI/loyal-6gb",
+    "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "category": "text",
-    "link": "https://huggingface.co/LoyalAI/loyal-6gb",
-    "description": "gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "description": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron-labs-cascade-3, mixture-of-experts, reasoning, agentic-coding, tool-use, conversational, custom_code, base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, base_model:finetune:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, license:other, eval-results, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -240,21 +235,26 @@
     ]
   },
   {
-    "name": "TelegramMessenger/TinyASR",
-    "category": "audio",
-    "link": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "description": "tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual, quantized, int4, on-device, streaming, zipformer, zapformer, af, am, ar, as, az, ba, be, bg, bn, bs, cs, da, de, el, en, es, et, fa, fi, fr, gu, he, hi, hr, hu, hy, id, is, it, ja, ka, kk, km, kn, ko, ku, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, nb, nl, nn, or, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, ta, te, tg, th, tk, tr, tt, uk, ur, uz, vi, yue, zh, license:gpl-3.0, region:us",
+    "name": "LoyalAI/loyal-6gb",
+    "category": "text",
+    "link": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "description": "gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us",
     "downloadUrl": "",
     "mates": [
       {
-        "name": "Qwen",
-        "link": "https://huggingface.co/Qwen",
-        "description": "转写后的文本理解"
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
       },
       {
-        "name": "Stable Audio",
-        "link": "https://stability.ai/stable-audio",
-        "description": "音频生成"
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
       }
     ]
   },
@@ -399,6 +399,30 @@
         "name": "BLIP",
         "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
         "description": "图像描述生成"
+      }
+    ]
+  },
+  {
+    "name": "sand-ai/MAGI-2",
+    "category": "video",
+    "link": "https://huggingface.co/sand-ai/MAGI-2",
+    "description": "safetensors, video-generation, audio-generation, text-to-video, image-to-video, mixture-of-experts, license:other, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Whisper",
+        "link": "https://openai.com/research/whisper",
+        "description": "视频配音和字幕生成"
+      },
+      {
+        "name": "Flowframes",
+        "link": "https://nmkd.itch.io/flowframes",
+        "description": "视频插帧和流畅化"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "背景音乐生成"
       }
     ]
   },

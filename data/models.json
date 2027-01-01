@@ -139,6 +139,30 @@
     ]
   },
   {
+    "name": "sand-ai/MAGI-2",
+    "category": "video",
+    "link": "https://huggingface.co/sand-ai/MAGI-2",
+    "description": "magi-2, safetensors, video-generation, audio-generation, text-to-video, image-to-video, mixture-of-experts, license:other, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "Whisper",
+        "link": "https://openai.com/research/whisper",
+        "description": "视频配音和字幕生成"
+      },
+      {
+        "name": "Flowframes",
+        "link": "https://nmkd.itch.io/flowframes",
+        "description": "视频插帧和流畅化"
+      },
+      {
+        "name": "Stable Audio",
+        "link": "https://stability.ai/stable-audio",
+        "description": "背景音乐生成"
+      }
+    ]
+  },
+  {
     "name": "FermionResearch/Neutrino-2",
     "category": "text",
     "link": "https://huggingface.co/FermionResearch/Neutrino-2",
@@ -163,26 +187,26 @@
     ]
   },
   {
-    "name": "sand-ai/MAGI-2",
-    "category": "video",
-    "link": "https://huggingface.co/sand-ai/MAGI-2",
-    "description": "magi-2, safetensors, video-generation, audio-generation, text-to-video, image-to-video, mixture-of-experts, license:other, region:us",
+    "name": "riverai-org/River-1-Base",
+    "category": "text",
+    "link": "https://huggingface.co/riverai-org/River-1-Base",
+    "description": "transformers, safetensors, river_1, text-generation, custom_code, license:other, region:us",
     "downloadUrl": "",
     "mates": [
       {
-        "name": "Whisper",
-        "link": "https://openai.com/research/whisper",
-        "description": "视频配音和字幕生成"
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
       },
       {
-        "name": "Flowframes",
-        "link": "https://nmkd.itch.io/flowframes",
-        "description": "视频插帧和流畅化"
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
       },
       {
-        "name": "Stable Audio",
-        "link": "https://stability.ai/stable-audio",
-        "description": "背景音乐生成"
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
       }
     ]
   },
@@ -307,34 +331,10 @@
     ]
   },
   {
-    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "category": "text",
-    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "name": "ByteDance/DreamLite2",
     "category": "image",
-    "link": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-    "description": "diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image, image-editing, fp8, int8, nvfp4, nf4, quantized, comfyui, uncensored, base_model:Qwen/Qwen-Image-2.1, base_model:quantized:Qwen/Qwen-Image-2.1, license:other, region:us",
+    "link": "https://huggingface.co/ByteDance/DreamLite2",
+    "description": "diffusers, safetensors, Text-to-Image, Diffusers, Safetensors, DreamLite2Pipeline, text-to-image, arxiv:2612.12225, license:cc-by-nc-4.0, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -355,34 +355,10 @@
     ]
   },
   {
-    "name": "Sauers/daughter-eim1",
+    "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "category": "text",
-    "link": "https://huggingface.co/Sauers/daughter-eim1",
-    "description": "pytorch, safetensors, character-level, poetry, interpretability, text-generation, zh, region:us",
-    "downloadUrl": "",
-    "mates": [
-      {
-        "name": "LangChain",
-        "link": "https://python.langchain.com",
-        "description": "应用编排和 Agent 开发"
-      },
-      {
-        "name": "BGE Embedding",
-        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
-        "description": "知识库向量检索"
-      },
-      {
-        "name": "Vector Database",
-        "link": "https://www.pinecone.io",
-        "description": "知识库向量存储"
-      }
-    ]
-  },
-  {
-    "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-    "category": "text",
-    "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-    "description": "transformers, safetensors, dory2, text-generation, nvidia, pytorch, nemotron-labs, dory, conversational, en, dataset:nvidia/nemotron-post-training-v3, dataset:nvidia/nemotron-pre-training-datasets, arxiv:2612.47240, arxiv:2610.12582, license:other, endpoints_compatible, region:us",
+    "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "description": "gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration, refusal-direction, text-generation, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, license:mit, region:us",
     "downloadUrl": "",
     "mates": [
       {
@@ -423,6 +399,54 @@
         "name": "Vector Database",
         "link": "https://www.pinecone.io",
         "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "InfronAI/Qwen4-35B-A3B-Cyber",
+    "category": "text",
+    "link": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber",
+    "description": "peft, safetensors, cybersecurity, defensive-security, change-authorization, directional-ablation, orthogonal-subspace, lora, moe, qwen4, text-generation, conversational, base_model:Qwen/Qwen4-35B-A3B, base_model:adapter:Qwen/Qwen4-35B-A3B, license:apache-2.0, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "LangChain",
+        "link": "https://python.langchain.com",
+        "description": "应用编排和 Agent 开发"
+      },
+      {
+        "name": "BGE Embedding",
+        "link": "https://huggingface.co/BAAI/bge-large-zh-v1.5",
+        "description": "知识库向量检索"
+      },
+      {
+        "name": "Vector Database",
+        "link": "https://www.pinecone.io",
+        "description": "知识库向量存储"
+      }
+    ]
+  },
+  {
+    "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "category": "image",
+    "link": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "description": "diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image, image-editing, fp8, int8, nvfp4, nf4, quantized, comfyui, uncensored, base_model:Qwen/Qwen-Image-2.1, base_model:quantized:Qwen/Qwen-Image-2.1, license:other, region:us",
+    "downloadUrl": "",
+    "mates": [
+      {
+        "name": "ControlNet",
+        "link": "https://github.com/lllyasviel/ControlNet",
+        "description": "图像姿态和线稿控制"
+      },
+      {
+        "name": "Real-ESRGAN",
+        "link": "https://replicate.com/xinntao/realesrgan",
+        "description": "图像放大和修复"
+      },
+      {
+        "name": "BLIP",
+        "link": "https://huggingface.co/Salesforce/blip-image-captioning-large",
+        "description": "图像描述生成"
       }
     ]
   },
